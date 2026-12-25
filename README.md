@@ -1,16 +1,23 @@
-## Hi there 👋
+# Good evening, I'm MexicoHernandez
 
-<!--
-**MexicoHernandez/MexicoHernandez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer · Currently learning Go
 
-Here are some ideas to get you started:
+> Network engineer • PHP • Arabic & Turkish • surfing & gaming
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Never far from robotics
+- Happiest with a coffee and a blank page
+- 🧪 Exploring clean code
+- 🔨 Building a bot for personal use
+- `TypeScript, React & Node.js`
+- `Ruby`
+- `SQL & PostgreSQL`
+- `PHP`
+- `Elixir`
+- `Bash`
+- `TypeScript & Next.js`
+- ⚡ Into climbing and board games
+- 💬 Ask me about developer tooling
+- 🗣️ Native Lithuanian, conversational Hebrew
+- 📍 Based in Canberra Australia
+- self-hosting
+- side projects
